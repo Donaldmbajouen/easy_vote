@@ -68,7 +68,7 @@ export default {
 			},
 			fontFamily: {
 				sans: ['Inter', 'system-ui', 'sans-serif'],
-				display: ['Space Grotesk', 'system-ui', 'sans-serif'],
+				display: ['Sora', 'system-ui', 'sans-serif'],
 			},
 			keyframes: {
 				'accordion-down': {
@@ -96,8 +96,8 @@ export default {
 					to: { opacity: '1', transform: 'translateY(0)' },
 				},
 				'pulse-glow': {
-					'0%, 100%': { boxShadow: '0 0 0 0 hsl(160 84% 39% / 0.4)' },
-					'50%': { boxShadow: '0 0 0 12px hsl(160 84% 39% / 0)' },
+					'0%, 100%': { boxShadow: '0 0 0 0 hsl(142 76% 36% / 0.4)' },
+					'50%': { boxShadow: '0 0 0 12px hsl(142 76% 36% / 0)' },
 				},
 			},
 			animation: {
