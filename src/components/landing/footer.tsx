@@ -1,8 +1,8 @@
 "use client"
 
 import { useRef, useEffect } from "react"
-import { Vote } from "lucide-react"
 import gsap from "gsap"
+import logoVotarea from "@/assets/logo_votarea.png"
 import { ScrollTrigger } from "gsap/ScrollTrigger"
 
 if (typeof window !== "undefined") {
@@ -55,32 +55,15 @@ export function Footer() {
     <footer ref={footerRef} className="border-t border-border bg-card">
       <div className="mx-auto max-w-7xl px-4 py-16 lg:px-8">
         <div className="grid gap-12 md:grid-cols-2 lg:grid-cols-4">
-          {/* Brand */}
           <div data-foot>
-            <a href="#" className="group flex items-center gap-2.5">
-              <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-primary shadow-lg shadow-primary/25 transition-transform duration-300 group-hover:scale-110">
-                <Vote className="h-5 w-5 text-primary-foreground" />
-              </div>
-              <span className="font-display text-xl font-bold text-foreground">Votechain</span>
-            </a>
-            <p className="mt-4 text-sm leading-relaxed text-muted-foreground">
-              {"La plateforme SaaS professionnelle pour creer et gerer des concours de votes en ligne. Paiements securises, resultats en temps reel."}
-            </p>
-            <div className="mt-6 flex items-center gap-4">
-              {["Twitter", "LinkedIn", "Facebook", "Instagram"].map((social) => (
-                <a
-                  key={social}
-                  href="#"
-                  className="flex h-9 w-9 items-center justify-center rounded-lg bg-secondary text-xs font-bold text-muted-foreground transition-all duration-300 hover:bg-primary/10 hover:text-primary hover:scale-110"
-                  aria-label={social}
-                >
-                  {social[0]}
-                </a>
-              ))}
+            <div className="group">
+              <img src={logoVotarea} alt="Votarea" className="h-14 w-auto transition-transform duration-300 group-hover:scale-105" />
             </div>
+            <p className="mt-4 text-sm leading-relaxed text-muted-foreground">
+              {"La plateforme SaaS professionnelle pour creer et gerer des competitions de votes en ligne. Paiements securises, resultats en temps reel."}
+            </p>
           </div>
 
-          {/* Link columns */}
           {Object.entries(footerLinks).map(([heading, links]) => (
             <div key={heading} data-foot>
               <h4 className="font-display text-sm font-bold text-card-foreground">{heading}</h4>
@@ -100,12 +83,10 @@ export function Footer() {
           ))}
         </div>
 
-        <div data-foot className="mt-12 flex flex-col items-center justify-between gap-4 border-t border-border pt-8 md:flex-row">
+        <div data-foot className="mt-12 flex flex-col items-center justify-between gap-6 border-t border-border pt-8 md:flex-row">
+          <p className="text-xs font-bold text-foreground">{"© 2026 Votarea. Tous droits reserves."}</p>
           <p className="text-xs text-muted-foreground">
-            {"© 2026 VotePro. Tous droits reserves."}
-          </p>
-          <p className="text-xs text-muted-foreground">
-            {"Fait avec soin pour les organisateurs du monde entier."}
+            {"La plateforme preferee des organisateurs en Afrique."}
           </p>
         </div>
       </div>

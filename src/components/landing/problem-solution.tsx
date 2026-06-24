@@ -1,7 +1,7 @@
 "use client"
 
 import { useRef, useEffect } from "react"
-import { MessageSquareX, ShieldAlert, Code, Clock, Zap, Eye, CreditCard, Puzzle, ArrowRight } from "lucide-react"
+import { MessageSquareX, ShieldAlert, Code, Clock, Zap, Eye, CreditCard, Puzzle, ArrowRight, ArrowDown } from "lucide-react"
 import gsap from "gsap"
 import { ScrollTrigger } from "gsap/ScrollTrigger"
 
@@ -90,20 +90,20 @@ export function ProblemSolution() {
       <div className="mx-auto max-w-7xl px-4 lg:px-8">
         <div ref={headerRef} className="mx-auto mb-16 max-w-2xl text-center">
           <span className="text-sm font-semibold uppercase tracking-wider text-primary">
-            Pourquoi Votechain ?
+            Pourquoi Votarea ?
           </span>
           <h2 className="mt-3 font-display text-3xl font-bold text-card-foreground md:text-4xl lg:text-5xl">
             <span className="text-balance">{"Fini les galeres d'organisation"}</span>
           </h2>
           <p className="mt-4 text-lg leading-relaxed text-muted-foreground">
-            {"Votechain est la solution tout-en-un pour creer, gerer et monétiser vos concours de votes en toute sécurité."}
+            {"Votarea est la solution tout-en-un pour creer, gerer et monetiser vos competitions de votes en toute securite."}
           </p>
         </div>
-
+        
         <div className="flex flex-col items-center gap-6 md:flex-row md:gap-8">
           {/* Problems column */}
           <div ref={problemRef} className="w-full flex-1 rounded-2xl border border-destructive/20 bg-destructive/[0.03] p-8">
-            <h3 className="mb-6 font-display text-lg font-bold text-destructive">Avant VotePro</h3>
+            <h3 className="mb-6 font-display text-lg font-bold text-destructive">Avant Votarea</h3>
             <div className="flex flex-col gap-4">
               {problems.map((item) => (
                 <div data-item key={item.text} className="group flex items-center gap-4 rounded-xl bg-destructive/5 px-4 py-3.5 transition-all duration-300 hover:bg-destructive/10">
@@ -116,14 +116,15 @@ export function ProblemSolution() {
             </div>
           </div>
 
-          {/* Arrow */}
+          {/* Flèche entre les deux cartes — ↓ mobile (empilé), → desktop (côte à côte) */}
           <div ref={arrowRef} className="flex h-14 w-14 flex-shrink-0 items-center justify-center rounded-full bg-primary shadow-lg shadow-primary/25">
-            <ArrowRight className="h-6 w-6 text-primary-foreground" />
+            <ArrowDown className="h-6 w-6 text-primary-foreground md:hidden" />
+            <ArrowRight className="hidden h-6 w-6 text-primary-foreground md:block" />
           </div>
 
           {/* Solutions column */}
           <div ref={solutionRef} className="w-full flex-1 rounded-2xl border border-primary/20 bg-primary/[0.03] p-8">
-            <h3 className="mb-6 font-display text-lg font-bold text-primary">Avec VotePro</h3>
+            <h3 className="mb-6 font-display text-lg font-bold text-primary">Avec Votarea</h3>
             <div className="flex flex-col gap-4">
               {solutions.map((item) => (
                 <div data-item key={item.text} className="group flex items-center gap-4 rounded-xl bg-primary/5 px-4 py-3.5 transition-all duration-300 hover:bg-primary/10">

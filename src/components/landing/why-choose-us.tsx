@@ -31,7 +31,7 @@ const reasons = [
   {
     icon: Headphones,
     title: "Support organisateurs dedie",
-    description: "Une equipe disponible 24/7 pour vous accompagner a chaque etape de votre concours.",
+    description: "Une equipe disponible 24/7 pour vous accompagner a chaque etape de votre competition.",
     highlight: false,
   },
   {
@@ -67,7 +67,7 @@ export function WhyChooseUs() {
   }, [])
 
   return (
-    <section ref={sectionRef} className="bg-background py-24 lg:py-32">
+    <section ref={sectionRef} className="bg-gradient-to-b from-muted/30 via-background to-background pt-12 pb-24 lg:pt-16 lg:pb-32">
       <div className="mx-auto max-w-7xl px-4 lg:px-8">
         <div className="mx-auto mb-16 max-w-2xl text-center">
           <span data-wh className="text-sm font-semibold uppercase tracking-wider text-primary">
@@ -82,7 +82,7 @@ export function WhyChooseUs() {
         </div>
 
         <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3" data-whgrid>
-          {reasons.map((reason, i) => (
+          {reasons.map((reason) => (
             <div
               data-whcard
               key={reason.title}

@@ -29,11 +29,11 @@ const countries: Country[] = [
   { name: "Togo", flag: "🇹🇬", currency: "XOF", currencySymbol: "FCFA", region: "Afrique de l'Ouest", methods: ["T-Money", "Flooz"] },
   { name: "Benin", flag: "🇧🇯", currency: "XOF", currencySymbol: "FCFA", region: "Afrique de l'Ouest", methods: ["MTN Money", "Moov Money"] },
   { name: "Guinee", flag: "🇬🇳", currency: "GNF", currencySymbol: "GNF", region: "Afrique de l'Ouest", methods: ["Orange Money", "MTN Money"] },
-  { name: "France", flag: "🇫🇷", currency: "EUR", currencySymbol: "EUR", region: "Europe", methods: ["Carte bancaire", "PayPal", "Virement"] },
+  { name: "France", flag: "🇫🇷", currency: "EUR", currencySymbol: "EUR", region: "Europe", methods: ["Carte bancaire", "NotchPay", "Virement"] },
   { name: "Belgique", flag: "🇧🇪", currency: "EUR", currencySymbol: "EUR", region: "Europe", methods: ["Carte bancaire", "Bancontact"] },
-  { name: "Canada", flag: "🇨🇦", currency: "CAD", currencySymbol: "CAD", region: "Amerique", methods: ["Carte bancaire", "PayPal"] },
+  { name: "Canada", flag: "🇨🇦", currency: "CAD", currencySymbol: "CAD", region: "Amerique", methods: ["Carte bancaire", "NotchPay"] },
   { name: "Suisse", flag: "🇨🇭", currency: "CHF", currencySymbol: "CHF", region: "Europe", methods: ["Carte bancaire", "TWINT"] },
-  { name: "USA", flag: "🇺🇸", currency: "USD", currencySymbol: "USD", region: "Amerique", methods: ["Carte bancaire", "PayPal"] },
+  { name: "USA", flag: "🇺🇸", currency: "USD", currencySymbol: "USD", region: "Amerique", methods: ["Carte bancaire", "NotchPay"] },
   { name: "Nigeria", flag: "🇳🇬", currency: "NGN", currencySymbol: "NGN", region: "Afrique de l'Ouest", methods: ["Carte bancaire", "Bank Transfer"] },
 ]
 
@@ -49,7 +49,7 @@ const currencies = [
 const payMethods = [
   { label: "Mobile Money", detail: "Orange, MTN, Wave, M-Pesa, Airtel...", icon: Smartphone },
   { label: "Cartes bancaires", detail: "Visa, Mastercard internationales", icon: Banknote },
-  { label: "Portefeuilles", detail: "PayPal, virements bancaires", icon: Landmark },
+  { label: "Portefeuilles", detail: "NotchPay, virements bancaires", icon: Landmark },
 ]
 
 export function CountriesCoverage() {
@@ -109,7 +109,7 @@ export function CountriesCoverage() {
             <span className="text-balance">{"Disponible dans 16+ pays et devises"}</span>
           </h2>
           <p data-covheader className="mt-4 text-lg leading-relaxed text-muted-foreground">
-            {"Votechain couvre l'Afrique francophone, l'Europe, et l'Amerique du Nord avec les methodes de paiement locales de chaque marche."}
+            {"Votarea couvre l'Afrique francophone, l'Europe, et l'Amerique du Nord avec les methodes de paiement locales de chaque marche."}
           </p>
         </div>
 

@@ -1,7 +1,7 @@
 "use client"
 
 import { useRef, useEffect, useState } from "react"
-import { Crown, Music, GraduationCap, Heart, Drum, ArrowRight, type LucideIcon } from "lucide-react"
+import { Crown, Music, GraduationCap, Drum, ArrowRight, type LucideIcon } from "lucide-react"
 import gsap from "gsap"
 import { ScrollTrigger } from "gsap/ScrollTrigger"
 
@@ -20,14 +20,14 @@ interface UseCase {
 const useCases: UseCase[] = [
   {
     icon: Crown,
-    title: "Concours de beaute",
+    title: "Competition de beaute",
     description: "Miss & Mister, elections de reine ou roi : creez un vote professionnel et equitable pour vos evenements de mode et de beaute.",
     image: "/images/use-case-beauty.jpg",
-    stats: "200+ concours lances",
+    stats: "200+ competitions lancees",
   },
   {
     icon: Music,
-    title: "Concours de talents",
+    title: "Competition de talents",
     description: "Chant, danse, photo, slam : laissez le public elire le meilleur talent grace a un systeme de vote transparent.",
     image: "/images/use-case-talent.jpg",
     stats: "150+ shows organises",
@@ -35,14 +35,14 @@ const useCases: UseCase[] = [
   {
     icon: GraduationCap,
     title: "Votes etudiants",
-    description: "Elections de delegues, concours inter-ecoles, votes associatifs transparents sur campus.",
+    description: "Elections de delegues, competitions inter-ecoles, votes associatifs transparents sur campus.",
     image: "/images/use-case-student.jpg",
     stats: "80+ campus",
   },
   {
     icon: Drum,
     title: "Evenements culturels",
-    description: "Festivals, journees culturelles, concours culinaires : engagez et faites participer votre audience.",
+    description: "Festivals, journees culturelles, competitions culinaires : engagez et faites participer votre audience.",
     image: "/images/use-case-cultural.jpg",
     stats: "100+ festivals",
   },
@@ -92,10 +92,10 @@ export function UseCases() {
             {"Cas d'usage"}
           </span>
           <h2 data-ucheader className="mt-3 font-display text-3xl font-bold text-card-foreground md:text-4xl lg:text-5xl">
-            <span className="text-balance">{"Pour tous types de concours"}</span>
+            <span className="text-balance">{"Pour tous types de competitions"}</span>
           </h2>
           <p data-ucheader className="mt-4 text-lg leading-relaxed text-muted-foreground">
-            {"Votechain s'adapte a tous les secteurs et types d'evenements."}
+            {"Votarea s'adapte a tous les secteurs et types d'evenements."}
           </p>
         </div>
 

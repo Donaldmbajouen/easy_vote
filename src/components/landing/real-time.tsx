@@ -41,10 +41,10 @@ function AnimatedStat({ target, suffix, label }: { target: number; suffix: strin
 }
 
 const liveEvents = [
-  { text: "Amina K. vient de recevoir 15 votes", time: "A l'instant", isNew: true },
+  { text: "Princesse N. vient de recevoir 15 votes", time: "A l'instant", isNew: true },
   { text: "Nouveau record : 500 votes en 1 heure", time: "Il y a 2 min", isNew: true },
   { text: "Le classement a change !", time: "Il y a 5 min", isNew: false },
-  { text: "David M. passe en 2e position", time: "Il y a 8 min", isNew: false },
+  { text: "Donald M. passe en 2e position", time: "Il y a 8 min", isNew: false },
 ]
 
 export function RealTime() {
